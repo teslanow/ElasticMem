@@ -1,0 +1,11 @@
+*.log
+*.txt
+*.bin
+figures/*
+*.png
+*.pdf
+*.jpg
+*.npz
+data/*
+*.pkl
+*.npy
